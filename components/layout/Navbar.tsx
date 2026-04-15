@@ -36,7 +36,7 @@ export default function Navbar() {
         <div className="container mx-auto px-6 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <Code2 className="w-8 h-8 text-cyan-400" />
-            <span className="text-xl font-bold text-white tracking-widest text-glow">NK</span>
+            <span className="text-xl font-bold text-white tracking-widest text-glow">RK</span>
           </div>
 
           {/* Desktop Nav */}
